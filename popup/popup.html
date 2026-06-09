@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      width: 260px;
+      font-family: 'Segoe UI', sans-serif;
+      background: #f8f9fa;
+    }
+
+    .header {
+      background: #1a1a2e;
+      color: white;
+      padding: 14px 16px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .header span { font-size: 20px; }
+    .header h1 { font-size: 15px; font-weight: 600; }
+
+    .body { padding: 16px; }
+
+    .url-box {
+      background: white;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+    }
+
+    .url-label {
+      font-size: 11px;
+      color: #888;
+      margin-bottom: 4px;
+    }
+
+    .url-text {
+      font-size: 12px;
+      color: #333;
+      word-break: break-all;
+    }
+
+    .result {
+      border-radius: 8px;
+      padding: 14px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .result.safe    { background: #f0fff4; border: 1px solid #38a169; }
+    .result.danger  { background: #fff0f0; border: 1px solid #e53e3e; }
+    .result.loading { background: #f7fafc; border: 1px solid #cbd5e0; }
+
+    .result-icon { font-size: 28px; }
+
+    .result-info .label {
+      font-weight: 700;
+      font-size: 15px;
+    }
+
+    .safe   .label { color: #276749; }
+    .danger .label { color: #c53030; }
+
+    .result-info .confidence {
+      font-size: 12px;
+      color: #666;
+      margin-top: 2px;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <span>🛡️</span>
+    <h1>CyberURL</h1>
+  </div>
+
+  <div class="body">
+    <div class="url-box">
+      <div class="url-label">Current page</div>
+      <div class="url-text" id="current-url">Loading...</div>
+    </div>
+
+    <div class="result loading" id="result-box">
+      <span class="result-icon">⏳</span>
+      <div class="result-info">
+        <div class="label">Analyzing...</div>
+        <div class="confidence">Please wait</div>
+      </div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

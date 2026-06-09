@@ -1,0 +1,43 @@
+#url-shield-tooltip {
+  position: fixed;
+  z-index: 999999;
+  display: none;
+  flex-direction: column;
+  gap: 4px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 13px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  pointer-events: none; /* không block hover của user */
+  min-width: 180px;
+}
+
+/* Màu đỏ khi malicious */
+.shield-danger {
+  background: #fff0f0;
+  border-left: 4px solid #e53e3e;
+  color: #c53030;
+}
+
+/* Màu xanh khi safe */
+.shield-safe {
+  background: #f0fff4;
+  border-left: 4px solid #38a169;
+  color: #276749;
+}
+
+.shield-icon {
+  font-size: 16px;
+}
+
+.shield-label {
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
+
+.shield-confidence {
+  font-size: 12px;
+  opacity: 0.8;
+}
